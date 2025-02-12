@@ -38,6 +38,6 @@ is a value out of bounds 240+240+70=550
 
 * 1-8X/Y-pos
 
-sets the start coordinates of the sprite (550)
 ![image](https://github.com/user-attachments/assets/6745d254-4ba6-4ca2-b1b8-9ec4bd43d11c)
+sets the start coordinates of the sprite (550)
 
