@@ -1,3 +1,5 @@
+most of the variables are re-set on startup
+
 * samples
 
 ![image](https://github.com/user-attachments/assets/64e3b3ad-42eb-43c4-ac75-ab12f6c72856)
