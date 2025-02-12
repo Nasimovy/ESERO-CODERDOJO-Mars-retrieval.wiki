@@ -1,3 +1,6 @@
+the joystick sets the amount of samples to be found with a maximum of 8
+
+
 when joystick is pulled up:
 - sample count is increased by 1 until max samples has been reached (8)
 
