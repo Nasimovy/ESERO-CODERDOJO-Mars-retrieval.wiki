@@ -1,5 +1,5 @@
 on startup:
-- variables are set
+- [variables](https://github.com/Nasimovy/ESERO-CODERDOJO-Mars-retrieval/wiki/variables) are set
 - battery level is checked
 - smart camera is set to color block detection mode
 - smart camera light is turned on
