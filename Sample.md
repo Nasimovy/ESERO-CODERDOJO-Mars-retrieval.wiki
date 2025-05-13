@@ -1,0 +1,1 @@
+the size and color of the Sample
